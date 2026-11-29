@@ -4,8 +4,12 @@ title: Placeholder title
 description: One sentence saying what this note is.
 tags: [placeholder]
 status: draft
-generated: YYYY-MM-DD
-verified: YYYY-MM-DD
+generated:
+  by: <agent or person>
+  at: YYYY-MM-DDTHH:MM:SS+00:00
+verified:
+  by: <agent or person>
+  at: YYYY-MM-DD
 check_by: YYYY-MM-DD
 ---
 
