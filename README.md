@@ -21,6 +21,8 @@ agentic-memory/
 
 Each folder has an `index.md` (what goes here, plus links) and a `_template.md` to copy.
 
+The layout follows Google's [Open Knowledge Format](https://github.com/open-knowledge-format/open-knowledge-format) (OKF), and the root `index.md` declares `okf_version: "0.3"`.
+
 ## Conventions
 
 1. Every folder has a reserved `index.md`. It lists and links what is inside.

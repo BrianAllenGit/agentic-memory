@@ -1,3 +1,7 @@
+---
+okf_version: "0.3"
+---
+
 # Memory index
 
 Start here. One line per folder.
